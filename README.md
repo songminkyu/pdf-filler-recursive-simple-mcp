@@ -33,7 +33,7 @@ Perfect for developers who want PDF filling while coding in Cursor.
 ### 🖥️ **For Claude Desktop**
 
 #### Quick Install
-1. **[Download the latest .mcpb file from Releases](https://github.com/silverstein/pdf-filler-simple/releases/latest)**
+1. **[Download the latest .mcpb file from Releases](https://github.com/silverstein/pdf-filler-recursive-simple-mcp/releases/latest)**
 2. Double-click the `.mcpb` file to install in Claude Desktop
 
 Or manually:
@@ -45,8 +45,8 @@ NOTE: The extension is also available in the Claude Extensions directory. If ins
 
 #### Build from Source
 ```bash
-git clone https://github.com/silverstein/pdf-filler-simple
-cd pdf-filler-simple
+git clone https://github.com/silverstein/pdf-filler-recursive-simple-mcp
+cd pdf-filler-recursive-simple-mcp
 npm install
 npm install -g @anthropic-ai/mcpb
 mcpb pack
@@ -56,7 +56,7 @@ mcpb pack
 ### ⚡ **For Cursor**
 
 #### 📦 Easy Install
-1. **[Download pdf-filler-mcp.zip from Releases](https://github.com/silverstein/pdf-filler-simple/releases/latest)**
+1. **[Download pdf-filler-mcp.zip from Releases](https://github.com/silverstein/pdf-filler-recursive-simple-mcp/releases/latest)**
 2. **Unzip** the file anywhere
 3. **Mac users**: Double-click `install.command` 
 4. **All users**: Or run `./smart-install.sh` in Terminal
@@ -64,8 +64,8 @@ mcpb pack
 
 #### 🛠️ Developer Install
 ```bash
-git clone https://github.com/silverstein/pdf-filler-simple
-cd pdf-filler-simple
+git clone https://github.com/silverstein/pdf-filler-recursive-simple-mcp
+cd pdf-filler-recursive-simple-mcp
 npm install
 
 # Add to your ~/.cursor/mcp.json:
@@ -160,7 +160,7 @@ This solution uses:
 
 ### Project Structure
 ```
-pdf-filler-simple/
+pdf-filler-recursive-simple-mcp/
 ├── server/index.js           # MCP server (works for both!)
 ├── package.json             # Node.js dependencies
 ├── manifest.json            # Claude Desktop extension metadata
